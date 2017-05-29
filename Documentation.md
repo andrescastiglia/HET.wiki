@@ -8,10 +8,10 @@
 * Server
     * [Service](Service)
     * [Router](Router)
-    * [Recipient List](Recepient_List)
+    * [RecipientList](RecepientList)
     * [Splitter](Splitter)
     * [Aggregator](Aggregator)
-    * [Dead Letter](Dead_Letter)
+    * [DeadLetter](DeadLetter)
 
 **Content**
 
