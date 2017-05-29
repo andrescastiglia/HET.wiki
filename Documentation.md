@@ -1,18 +1,3 @@
-**Index**
-
-* [Install](Install)
-* Client
-    * [Raw](Raw)
-    * [NET](NET)
-    * [Java](Java)
-* Server
-    * [Service](Service)
-    * [Router](Router)
-    * [RecipientList](RecepientList)
-    * [Splitter](Splitter)
-    * [Aggregator](Aggregator)
-    * [DeadLetter](DeadLetter)
-
 **Content**
 
 An enterprise has multiple applications that are being built independently, with different languages and platforms. The enterprise needs to share data and processes in a responsive way.
