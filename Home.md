@@ -1,4 +1,4 @@
-****The Need for Integration****
+**The Need for Integration**
 
 Enterprises are typically comprised of hundreds if not thousands of applications that are custom-built, acquired from a third-party, part of a legacy system, or a combination thereof, operating in multiple tiers of different operating system platforms. It is not uncommon to find an enterprise that has 30 different Websites, three instances of SAP and countless departmental solutions.
 
@@ -14,7 +14,7 @@ Users such as customers, business partners and internal users do generally not t
 
 In order to support common business processes and data sharing across applications, these applications need to be integrated. Application integration needs to provide efficient, reliable and secure data exchange between multiple enterprise applications.
 
-*****Integration Challenges*****
+**Integration Challenges**
 
 * Enterprise integration requires a significant shift in corporate politics. Business applications generally focus on a specific functional area, such as Customer Relationship Management (CRM), Billing, Finance, etc. This seems to be an extension of Conway's famous law that postulates that "Organizations which design systems are constrained to produce designs which are copies of the communication structures of these organizations." As a result, many IT groups are organized in alignment with these functional areas. Successful enterprise integration does not only need to establish communication between multiple computer systems but also between business units and IT departments -- in an integrated enterprise application groups no longer control a specific application because each application is now part of an overall flow of integrated applications and services.
 * Because of their wide scope, integration efforts typically have far-reaching implications on the business. Once the processing of the most critical business functions is incorporated into an integration solution, the proper functioning of that solution becomes vital to the business. A failing or misbehaving integration solution can cost a business millions of Dollars in lost orders, misrouted payments and disgruntled customers.
@@ -25,7 +25,7 @@ In order to support common business processes and data sharing across applicatio
 
 Anyone who has been through an EAI deployment can attest to the fact that EAI solutions are a critical component of today's enterprise strategies, but make IT life harder, not easier. It's a long way between the high-level vision of the integrated enterprise (defined by terms such as "Straight-Through-Processing", "T+1", "Agile Enterprise") and the nuts-and-bolts implementations (what parameters did System.Messaging.XmlMessageFormatter take again?).
 
-****How Integration Patterns Can Help****
+**How Integration Patterns Can Help**
 
 There are no simple answers for enterprise integration. In our opinion, anyone who claims that integration is easy must be either incredibly smart (or at least a good bit smarter than the rest of us), incredibly ignorant (OK, let's say optimistic), or they have a financial interest in making you believe that integration is easy.
 
