@@ -12,45 +12,45 @@ public class Dummy {
 	// http://localhost:9000/Het/execute
 	public static void main(String[] args) {
 
-	try {
+		try {
 
-		URL url = new URL("http://localhost:9000/Het/execute");
-		HttpURLConnection conn = (HttpURLConnection) url.openConnection();
-		conn.setDoOutput(true);
-		conn.setRequestMethod("POST");
-		conn.setRequestProperty("Content-Type", "application/json");
+			URL url = new URL("http://localhost:9000/Het/execute");
+			HttpURLConnection conn = (HttpURLConnection) url.openConnection();
+			conn.setDoOutput(true);
+			conn.setRequestMethod("POST");
+			conn.setRequestProperty("Content-Type", "application/json");
 
-		String input = "{\"Token\":\"\",\"InputChannel\":\"ch1\",\"OutputChannel\":\"ch7\",\"Message\":\"a|b|c\",\"TimeoutSeconds\":120}";
+			String input = "{\"Token\":\"\",\"InputChannel\":\"ch1\",\"OutputChannel\":\"ch7\",\"Message\":\"a|b|c\",\"TimeoutSeconds\":120}";
 
-		OutputStream os = conn.getOutputStream();
-		os.write(input.getBytes());
-		os.flush();
+			OutputStream os = conn.getOutputStream();
+			os.write(input.getBytes());
+			os.flush();
 
-		if (conn.getResponseCode() != HttpURLConnection.HTTP_CREATED) {
-			throw new RuntimeException("Failed : HTTP error code : "
-				+ conn.getResponseCode());
-		}
+			if (conn.getResponseCode() != HttpURLConnection.HTTP_CREATED) {
+				throw new RuntimeException("Failed : HTTP error code : "
+					+ conn.getResponseCode());
+			}
 
-		BufferedReader br = new BufferedReader(new InputStreamReader(
+			BufferedReader br = new BufferedReader(new InputStreamReader(
 				(conn.getInputStream())));
 
-		String output;
-		System.out.println("Output from Server .... \n");
-		while ((output = br.readLine()) != null) {
-			System.out.println(output);
+			String output;
+			System.out.println("Output from Server .... \n");
+			while ((output = br.readLine()) != null) {
+				System.out.println(output);
+			}
+
+			conn.disconnect();
+
+		} catch (MalformedURLException e) {
+
+			e.printStackTrace();
+
+		} catch (IOException e) {
+
+			e.printStackTrace();
+
 		}
-
-		conn.disconnect();
-
-	} catch (MalformedURLException e) {
-
-		e.printStackTrace();
-
-	} catch (IOException e) {
-
-		e.printStackTrace();
-
 	}
-
 }
 ```
