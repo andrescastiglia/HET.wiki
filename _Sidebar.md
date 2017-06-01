@@ -1,6 +1,5 @@
 **Index**
 
-* [Principal](Documentation)
 * [Install](Install)
 * Client
     * [Raw](Raw)
